@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+     anirudh     1.0000    0.9000    0.9474        30
+       kasak     1.0000    1.0000    1.0000        31
+     papince     1.0000    1.0000    1.0000        31
+       tanuj     0.9143    1.0000    0.9552        32
+
+    accuracy                         0.9758       124
+   macro avg     0.9786    0.9750    0.9756       124
+weighted avg     0.9779    0.9758    0.9757       124
